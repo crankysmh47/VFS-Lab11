@@ -1,0 +1,6 @@
+# Ignore generated data files
+sample.dat
+
+# Ignore Python cache
+__pycache__/
+*.pyc
